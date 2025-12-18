@@ -11,6 +11,9 @@ A modern Python GUI application for managing patient data in a hospital setting,
 - **Modern UI**: Customizable theme (Light/Dark/System)
 - **Patient ID Generation**: Automatic ID generation
 
+## Interface (Screenshot)
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/437e5bde-fed1-4ebf-be3d-04aa8415766f" />
+
 ## Installation
 
 1. Clone the repository:
