@@ -1,0 +1,7 @@
+
+echo "venv/" > .gitignore
+echo "__pycache__/" >> .gitignore
+echo "*.pyc" >> .gitignore
+echo ".DS_Store" >> .gitignore
+echo "*.db" >> .gitignore
+echo "*.sqlite" >> .gitignore
